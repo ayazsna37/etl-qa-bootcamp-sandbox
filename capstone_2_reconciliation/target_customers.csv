@@ -1,0 +1,5 @@
+customer_id,name,plan,monthly_fee
+1,Alice,Basic,9.99
+2,Bob,Pro,29.99
+3,Charlie,Pro,19.99
+5,Eve,Basic,9.99

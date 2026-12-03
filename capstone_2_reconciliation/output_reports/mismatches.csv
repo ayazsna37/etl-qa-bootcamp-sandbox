@@ -1,0 +1,2 @@
+customer_id,name,expected_fee,actual_fee
+2,Bob,19.99,29.99
